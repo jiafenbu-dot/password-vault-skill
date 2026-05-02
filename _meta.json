@@ -1,0 +1,9 @@
+{
+  "ownerId": "password-vault",
+  "slug": "password-vault",
+  "version": "2.0.0",
+  "displayName": {"zh":"密码保险箱","en":"Password Vault"},
+  "description": {"zh":"AES-256-GCM加密密码保险箱，支持生成、加密存储、完整密码查看","en":"AES-256-GCM password vault"},
+  "category": "security",
+  "author": "DevMaster"
+}
